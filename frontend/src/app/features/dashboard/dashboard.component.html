@@ -1,0 +1,80 @@
+<div class="page-header">
+  <h1>Dashboard</h1>
+</div>
+
+@if (loading) {
+  <div class="loading-state"><mat-spinner diameter="36"></mat-spinner></div>
+}
+
+@if (!loading && summary) {
+  <div class="stat-cards">
+    <mat-card class="stat-card">
+      <mat-icon class="stat-icon">confirmation_number</mat-icon>
+      <div>
+        <p class="stat-value">{{ summary.totalTickets }}</p>
+        <p class="stat-label">Total Tickets</p>
+      </div>
+    </mat-card>
+
+    <mat-card class="stat-card critical">
+      <mat-icon class="stat-icon">warning</mat-icon>
+      <div>
+        <p class="stat-value">{{ summary.openCriticalCount }}</p>
+        <p class="stat-label">Open Critical Tickets</p>
+      </div>
+    </mat-card>
+
+    <mat-card class="stat-card">
+      <mat-icon class="stat-icon">schedule</mat-icon>
+      <div>
+        <p class="stat-value">
+          {{ summary.averageResolutionHours !== null ? (summary.averageResolutionHours | number: '1.0-1') + 'h' : '—' }}
+        </p>
+        <p class="stat-label">Avg. Resolution Time</p>
+      </div>
+    </mat-card>
+
+    @for (entry of statusEntries; track entry.status) {
+      <mat-card class="stat-card">
+        <mat-icon class="stat-icon">label</mat-icon>
+        <div>
+          <p class="stat-value">{{ entry.count }}</p>
+          <p class="stat-label">{{ entry.status | readableEnum }}</p>
+        </div>
+      </mat-card>
+    }
+  </div>
+
+  <div class="lower-grid">
+    <mat-card>
+      <mat-card-header><mat-card-title>Tickets Created (Last 14 Days)</mat-card-title></mat-card-header>
+      <mat-card-content>
+        <canvas #trendCanvas width="640" height="220"></canvas>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card>
+      <mat-card-header><mat-card-title>Agent Workload</mat-card-title></mat-card-header>
+      <mat-card-content>
+        <table class="workload-table">
+          <thead>
+            <tr><th>Agent</th><th>Open</th><th>In Progress</th><th>Total Active</th></tr>
+          </thead>
+          <tbody>
+            @for (agent of summary.agentWorkload; track agent.agentId) {
+              <tr>
+                <td>{{ agent.agentName }}</td>
+                <td>{{ agent.openCount }}</td>
+                <td>{{ agent.inProgressCount }}</td>
+                <td><strong>{{ agent.totalActiveCount }}</strong></td>
+              </tr>
+            }
+            @if (summary.agentWorkload.length === 0) {
+              <tr><td colspan="4" class="empty-hint">No agents yet.</td></tr>
+            }
+          </tbody>
+        </table>
+      </mat-card-content>
+    </mat-card>
+  </div>
+}

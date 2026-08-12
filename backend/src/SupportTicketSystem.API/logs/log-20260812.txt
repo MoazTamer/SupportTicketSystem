@@ -1,0 +1,655 @@
+2026-08-12 00:07:39.948 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2026-08-12 00:07:39.992 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 2.1383 ms
+2026-08-12 00:07:40.000 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 51.1889ms
+2026-08-12 00:07:40.052 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-12 00:07:40.064 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - 200 13782 application/javascript; charset=utf-8 12.1238ms
+2026-08-12 00:07:40.139 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - null null
+2026-08-12 00:07:40.188 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.0708ms
+2026-08-12 00:07:40.356 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2026-08-12 00:07:40.452 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 82.3984 ms
+2026-08-12 00:07:40.458 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 101.264ms
+2026-08-12 00:07:46.896 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-08-12 00:07:46.905 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:07:46.910 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 5.7966 ms
+2026-08-12 00:07:46.916 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 20.1919ms
+2026-08-12 00:07:46.928 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 54
+2026-08-12 00:07:46.937 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:07:46.945 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 00:07:46.949 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto]] Login(SupportTicketSystem.BL.DTOs.Auth.LoginRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 00:07:47.293 +03:00 [INF] Executed DbCommand (31ms) [Parameters=[@__email_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-08-12 00:07:47.322 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API) in 367.229ms
+2026-08-12 00:07:47.328 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 00:07:47.334 +03:00 [WRN] InvalidCredentialsException on POST /api/auth/login: Invalid email or password.
+2026-08-12 00:07:47.341 +03:00 [INF] HTTP POST /api/auth/login responded 401 in 404.8535 ms
+2026-08-12 00:07:47.350 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 401 null application/problem+json 421.874ms
+2026-08-12 00:07:52.329 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-08-12 00:07:52.342 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:07:52.345 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 3.3138 ms
+2026-08-12 00:07:52.352 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 23.6313ms
+2026-08-12 00:07:52.364 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 56
+2026-08-12 00:07:52.374 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:07:52.377 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 00:07:52.381 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto]] Login(SupportTicketSystem.BL.DTOs.Auth.LoginRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 00:07:52.399 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-08-12 00:07:53.144 +03:00 [INF] Executed DbCommand (52ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (Size = 200), @p3='?' (DbType = DateTime2), @p4='?' (Size = 200), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAtUtc], [ExpiresAtUtc], [ReplacedByToken], [RevokedAtUtc], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-08-12 00:07:53.169 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto'.
+2026-08-12 00:07:53.178 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API) in 784.9035ms
+2026-08-12 00:07:53.212 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 00:07:53.225 +03:00 [INF] HTTP POST /api/auth/login responded 200 in 851.1087 ms
+2026-08-12 00:07:53.231 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 867.8694ms
+2026-08-12 00:07:59.173 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-08-12 00:07:59.185 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:07:59.187 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 2.7969 ms
+2026-08-12 00:07:59.194 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 20.9797ms
+2026-08-12 00:07:59.231 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 56
+2026-08-12 00:07:59.242 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:07:59.246 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 00:07:59.249 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto]] Login(SupportTicketSystem.BL.DTOs.Auth.LoginRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 00:07:59.261 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-08-12 00:07:59.888 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (Size = 200), @p3='?' (DbType = DateTime2), @p4='?' (Size = 200), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAtUtc], [ExpiresAtUtc], [ReplacedByToken], [RevokedAtUtc], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-08-12 00:07:59.897 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto'.
+2026-08-12 00:07:59.902 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API) in 645.621ms
+2026-08-12 00:07:59.909 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 00:07:59.912 +03:00 [INF] HTTP POST /api/auth/login responded 200 in 670.8208 ms
+2026-08-12 00:07:59.922 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 691.0181ms
+2026-08-12 00:08:01.914 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 00:08:01.925 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:08:01.929 +03:00 [INF] HTTP OPTIONS /api/tickets responded 204 in 3.7980 ms
+2026-08-12 00:08:01.941 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 204 null null 26.1729ms
+2026-08-12 00:08:01.952 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 00:08:01.962 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:08:01.966 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 00:08:01.969 +03:00 [INF] Route matched with {action = "Search", controller = "Tickets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.PagedResultDto`1[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto]]] Search(SupportTicketSystem.BL.DTOs.Tickets.TicketQueryDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.TicketsController (SupportTicketSystem.API).
+2026-08-12 00:08:01.987 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+2026-08-12 00:08:02.015 +03:00 [INF] Executed DbCommand (20ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[AssignedAgentId], [t0].[ClosedAtUtc], [t0].[CreatedAtUtc], [t0].[CreatedByUserId], [t0].[Description], [t0].[Priority], [t0].[ResolvedAtUtc], [t0].[RowVersion], [t0].[Status], [t0].[Title], [t0].[UpdatedAtUtc], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role], [u0].[Id], [u0].[CreatedAtUtc], [u0].[Email], [u0].[FirstName], [u0].[IsActive], [u0].[LastName], [u0].[PasswordHash], [u0].[Role]
+FROM (
+    SELECT [t].[Id], [t].[AssignedAgentId], [t].[ClosedAtUtc], [t].[CreatedAtUtc], [t].[CreatedByUserId], [t].[Description], [t].[Priority], [t].[ResolvedAtUtc], [t].[RowVersion], [t].[Status], [t].[Title], [t].[UpdatedAtUtc]
+    FROM [Tickets] AS [t]
+    ORDER BY [t].[CreatedAtUtc] DESC
+    OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+) AS [t0]
+INNER JOIN [Users] AS [u] ON [t0].[CreatedByUserId] = [u].[Id]
+LEFT JOIN [Users] AS [u0] ON [t0].[AssignedAgentId] = [u0].[Id]
+ORDER BY [t0].[CreatedAtUtc] DESC
+2026-08-12 00:08:02.024 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.PagedResultDto`1[[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto, SupportTicketSystem.BL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-12 00:08:02.028 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API) in 50.7285ms
+2026-08-12 00:08:02.033 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 00:08:02.038 +03:00 [INF] HTTP GET /api/tickets responded 200 in 76.1644 ms
+2026-08-12 00:08:02.044 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 200 null application/json; charset=utf-8 91.1575ms
+2026-08-12 00:33:34.399 +03:00 [INF] Executed DbCommand (62ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-12 00:33:34.679 +03:00 [INF] Executed DbCommand (54ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-12 00:33:34.701 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-12 00:33:34.713 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-12 00:33:34.786 +03:00 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-12 00:33:34.835 +03:00 [INF] No migrations were applied. The database is already up to date.
+2026-08-12 00:33:35.543 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-12 00:33:35.607 +03:00 [INF] Database migration and seeding completed.
+2026-08-12 00:33:36.043 +03:00 [INF] User profile is available. Using 'C:\Users\Moaz\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-12 00:33:36.587 +03:00 [INF] Now listening on: http://localhost:5000
+2026-08-12 00:33:36.956 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-12 00:33:36.974 +03:00 [INF] Hosting environment: Development
+2026-08-12 00:33:36.996 +03:00 [INF] Content root path: D:\Projects\Web\SupportTicketSystem\SupportTicketSystem\backend\src\SupportTicketSystem.API
+2026-08-12 00:33:37.319 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2026-08-12 00:33:37.915 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 208.1982 ms
+2026-08-12 00:33:37.943 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 628.0469ms
+2026-08-12 00:33:38.116 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - null null
+2026-08-12 00:33:38.116 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-12 00:33:38.155 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - 200 13782 application/javascript; charset=utf-8 38.8742ms
+2026-08-12 00:33:38.238 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - 200 null text/javascript; charset=UTF-8 122.3263ms
+2026-08-12 00:33:38.290 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2026-08-12 00:33:38.406 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 103.7276 ms
+2026-08-12 00:33:38.431 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 141.1651ms
+2026-08-12 00:33:40.246 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 00:33:40.269 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-08-12 00:33:40.412 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:33:40.420 +03:00 [INF] HTTP OPTIONS /api/tickets responded 204 in 155.8276 ms
+2026-08-12 00:33:40.436 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 204 null null 189.5746ms
+2026-08-12 00:33:40.468 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 00:33:40.491 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:33:40.852 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 00:33:40.954 +03:00 [INF] Route matched with {action = "Search", controller = "Tickets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.PagedResultDto`1[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto]]] Search(SupportTicketSystem.BL.DTOs.Tickets.TicketQueryDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.TicketsController (SupportTicketSystem.API).
+2026-08-12 00:33:41.508 +03:00 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+2026-08-12 00:33:42.175 +03:00 [INF] Executed DbCommand (74ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[AssignedAgentId], [t0].[ClosedAtUtc], [t0].[CreatedAtUtc], [t0].[CreatedByUserId], [t0].[Description], [t0].[Priority], [t0].[ResolvedAtUtc], [t0].[RowVersion], [t0].[Status], [t0].[Title], [t0].[UpdatedAtUtc], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role], [u0].[Id], [u0].[CreatedAtUtc], [u0].[Email], [u0].[FirstName], [u0].[IsActive], [u0].[LastName], [u0].[PasswordHash], [u0].[Role]
+FROM (
+    SELECT [t].[Id], [t].[AssignedAgentId], [t].[ClosedAtUtc], [t].[CreatedAtUtc], [t].[CreatedByUserId], [t].[Description], [t].[Priority], [t].[ResolvedAtUtc], [t].[RowVersion], [t].[Status], [t].[Title], [t].[UpdatedAtUtc]
+    FROM [Tickets] AS [t]
+    ORDER BY [t].[CreatedAtUtc] DESC
+    OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+) AS [t0]
+INNER JOIN [Users] AS [u] ON [t0].[CreatedByUserId] = [u].[Id]
+LEFT JOIN [Users] AS [u0] ON [t0].[AssignedAgentId] = [u0].[Id]
+ORDER BY [t0].[CreatedAtUtc] DESC
+2026-08-12 00:33:42.295 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.PagedResultDto`1[[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto, SupportTicketSystem.BL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-12 00:33:42.367 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API) in 1388.9647ms
+2026-08-12 00:33:42.375 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 00:33:42.386 +03:00 [INF] HTTP GET /api/tickets responded 200 in 1899.7388 ms
+2026-08-12 00:33:42.411 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 200 null application/json; charset=utf-8 1942.7621ms
+2026-08-12 00:43:41.295 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/dashboard/summary - null null
+2026-08-12 00:43:41.313 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:43:41.317 +03:00 [INF] HTTP OPTIONS /api/dashboard/summary responded 204 in 7.3730 ms
+2026-08-12 00:43:41.326 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/dashboard/summary - 204 null null 31.1878ms
+2026-08-12 00:43:41.343 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - null null
+2026-08-12 00:43:41.355 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:43:41.369 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '8/11/2026 9:37:59 PM', Current time (UTC): '8/11/2026 9:43:41 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-08-12 00:43:41.408 +03:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '8/11/2026 9:37:59 PM', Current time (UTC): '8/11/2026 9:43:41 PM'.
+2026-08-12 00:43:41.418 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-08-12 00:43:41.438 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-12 00:43:41.445 +03:00 [INF] HTTP GET /api/dashboard/summary responded 401 in 91.4042 ms
+2026-08-12 00:43:41.454 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - 401 null application/json 110.7195ms
+2026-08-12 00:43:41.467 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/refresh - null null
+2026-08-12 00:43:41.479 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:43:41.483 +03:00 [INF] HTTP OPTIONS /api/auth/refresh responded 204 in 4.4647 ms
+2026-08-12 00:43:41.491 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/refresh - 204 null null 24.0067ms
+2026-08-12 00:43:41.505 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/refresh - application/json 107
+2026-08-12 00:43:41.517 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:43:41.526 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Refresh (SupportTicketSystem.API)'
+2026-08-12 00:43:41.548 +03:00 [INF] Route matched with {action = "Refresh", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto]] Refresh(SupportTicketSystem.BL.DTOs.Auth.RefreshRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 00:43:42.190 +03:00 [INF] Executed DbCommand (36ms) [Parameters=[@__token_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[CreatedAtUtc], [r].[ExpiresAtUtc], [r].[ReplacedByToken], [r].[RevokedAtUtc], [r].[Token], [r].[UserId], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [RefreshTokens] AS [r]
+INNER JOIN [Users] AS [u] ON [r].[UserId] = [u].[Id]
+WHERE [r].[Token] = @__token_0
+2026-08-12 00:43:42.998 +03:00 [INF] Executed DbCommand (21ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 200), @p1='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (Size = 200), @p6='?' (DbType = DateTime2), @p7='?' (Size = 200), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [RefreshTokens] SET [ReplacedByToken] = @p0, [RevokedAtUtc] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+INSERT INTO [RefreshTokens] ([CreatedAtUtc], [ExpiresAtUtc], [ReplacedByToken], [RevokedAtUtc], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p3, @p4, @p5, @p6, @p7, @p8);
+2026-08-12 00:43:43.101 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto'.
+2026-08-12 00:43:43.117 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Refresh (SupportTicketSystem.API) in 1541.6378ms
+2026-08-12 00:43:43.124 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Refresh (SupportTicketSystem.API)'
+2026-08-12 00:43:43.128 +03:00 [INF] HTTP POST /api/auth/refresh responded 200 in 1612.3650 ms
+2026-08-12 00:43:43.135 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/refresh - 200 null application/json; charset=utf-8 1630.9453ms
+2026-08-12 00:43:43.147 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - null null
+2026-08-12 00:43:43.158 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:43:43.167 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API)'
+2026-08-12 00:43:43.182 +03:00 [INF] Route matched with {action = "GetSummary", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Dashboard.DashboardSummaryDto]] GetSummary(System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.DashboardController (SupportTicketSystem.API).
+2026-08-12 00:43:43.278 +03:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Status], COUNT(*)
+FROM [Tickets] AS [t]
+GROUP BY [t].[Status]
+2026-08-12 00:43:43.355 +03:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+WHERE [t].[Priority] = N'Critical' AND [t].[Status] IN (N'Open', N'InProgress')
+2026-08-12 00:43:43.407 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[CreatedAtUtc], [t].[ResolvedAtUtc]
+FROM [Tickets] AS [t]
+WHERE [t].[ResolvedAtUtc] IS NOT NULL
+2026-08-12 00:43:43.511 +03:00 [INF] Executed DbCommand (35ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[FirstName] + N' ' + [u].[LastName], (
+    SELECT COUNT(*)
+    FROM [Tickets] AS [t]
+    WHERE [u].[Id] = [t].[AssignedAgentId] AND [t].[Status] = N'Open'), (
+    SELECT COUNT(*)
+    FROM [Tickets] AS [t0]
+    WHERE [u].[Id] = [t0].[AssignedAgentId] AND [t0].[Status] = N'InProgress')
+FROM [Users] AS [u]
+WHERE [u].[Role] = N'SupportAgent' AND [u].[IsActive] = CAST(1 AS bit)
+2026-08-12 00:43:43.593 +03:00 [INF] Executed DbCommand (47ms) [Parameters=[@__since_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Key] AS [Date], COUNT(*) AS [Count]
+FROM (
+    SELECT CONVERT(date, [t].[CreatedAtUtc]) AS [Key]
+    FROM [Tickets] AS [t]
+    WHERE [t].[CreatedAtUtc] >= @__since_0
+) AS [t0]
+GROUP BY [t0].[Key]
+2026-08-12 00:43:43.621 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Dashboard.DashboardSummaryDto'.
+2026-08-12 00:43:43.674 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API) in 485.3325ms
+2026-08-12 00:43:43.681 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API)'
+2026-08-12 00:43:43.685 +03:00 [INF] HTTP GET /api/dashboard/summary responded 200 in 529.0117 ms
+2026-08-12 00:43:43.694 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - 200 null application/json; charset=utf-8 546.1344ms
+2026-08-12 00:52:13.215 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/dashboard/summary - null null
+2026-08-12 00:52:13.286 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:52:13.335 +03:00 [INF] HTTP OPTIONS /api/dashboard/summary responded 204 in 49.1897 ms
+2026-08-12 00:52:13.342 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/dashboard/summary - 204 null null 127.8117ms
+2026-08-12 00:52:13.374 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - null null
+2026-08-12 00:52:13.389 +03:00 [INF] CORS policy execution successful.
+2026-08-12 00:52:13.400 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API)'
+2026-08-12 00:52:13.406 +03:00 [INF] Route matched with {action = "GetSummary", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Dashboard.DashboardSummaryDto]] GetSummary(System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.DashboardController (SupportTicketSystem.API).
+2026-08-12 00:52:13.469 +03:00 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Status], COUNT(*)
+FROM [Tickets] AS [t]
+GROUP BY [t].[Status]
+2026-08-12 00:52:13.480 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+WHERE [t].[Priority] = N'Critical' AND [t].[Status] IN (N'Open', N'InProgress')
+2026-08-12 00:52:13.486 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[CreatedAtUtc], [t].[ResolvedAtUtc]
+FROM [Tickets] AS [t]
+WHERE [t].[ResolvedAtUtc] IS NOT NULL
+2026-08-12 00:52:13.524 +03:00 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[FirstName] + N' ' + [u].[LastName], (
+    SELECT COUNT(*)
+    FROM [Tickets] AS [t]
+    WHERE [u].[Id] = [t].[AssignedAgentId] AND [t].[Status] = N'Open'), (
+    SELECT COUNT(*)
+    FROM [Tickets] AS [t0]
+    WHERE [u].[Id] = [t0].[AssignedAgentId] AND [t0].[Status] = N'InProgress')
+FROM [Users] AS [u]
+WHERE [u].[Role] = N'SupportAgent' AND [u].[IsActive] = CAST(1 AS bit)
+2026-08-12 00:52:13.537 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@__since_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Key] AS [Date], COUNT(*) AS [Count]
+FROM (
+    SELECT CONVERT(date, [t].[CreatedAtUtc]) AS [Key]
+    FROM [Tickets] AS [t]
+    WHERE [t].[CreatedAtUtc] >= @__since_0
+) AS [t0]
+GROUP BY [t0].[Key]
+2026-08-12 00:52:13.541 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Dashboard.DashboardSummaryDto'.
+2026-08-12 00:52:13.547 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API) in 125.4813ms
+2026-08-12 00:52:13.550 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API)'
+2026-08-12 00:52:13.552 +03:00 [INF] HTTP GET /api/dashboard/summary responded 200 in 163.9125 ms
+2026-08-12 00:52:13.557 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - 200 null application/json; charset=utf-8 183.6205ms
+2026-08-12 09:37:50.446 +03:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-12 09:37:50.737 +03:00 [INF] Executed DbCommand (78ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-12 09:37:50.747 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-12 09:37:50.768 +03:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-12 09:37:50.841 +03:00 [INF] Executed DbCommand (37ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-12 09:37:50.878 +03:00 [INF] No migrations were applied. The database is already up to date.
+2026-08-12 09:37:51.454 +03:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-12 09:37:51.499 +03:00 [INF] Database migration and seeding completed.
+2026-08-12 09:37:51.979 +03:00 [INF] User profile is available. Using 'C:\Users\Moaz\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-12 09:37:52.335 +03:00 [INF] Now listening on: http://localhost:5000
+2026-08-12 09:37:52.495 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-12 09:37:52.498 +03:00 [INF] Hosting environment: Development
+2026-08-12 09:37:52.500 +03:00 [INF] Content root path: D:\Projects\Web\SupportTicketSystem\SupportTicketSystem\backend\src\SupportTicketSystem.API
+2026-08-12 09:37:53.366 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2026-08-12 09:37:54.122 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 178.3441 ms
+2026-08-12 09:37:54.136 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 777.7741ms
+2026-08-12 09:37:54.212 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-12 09:37:54.238 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - 200 13782 application/javascript; charset=utf-8 26.3517ms
+2026-08-12 09:37:54.269 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - null null
+2026-08-12 09:37:54.413 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - 200 null text/javascript; charset=UTF-8 144.3035ms
+2026-08-12 09:37:54.479 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2026-08-12 09:37:54.594 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 106.5561 ms
+2026-08-12 09:37:54.603 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 124.0561ms
+2026-08-12 09:38:11.566 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-08-12 09:38:11.575 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-08-12 09:38:11.640 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:38:11.644 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 71.8418 ms
+2026-08-12 09:38:11.650 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 83.935ms
+2026-08-12 09:38:11.658 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 56
+2026-08-12 09:38:11.674 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:38:11.787 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 09:38:11.858 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto]] Login(SupportTicketSystem.BL.DTOs.Auth.LoginRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 09:38:12.210 +03:00 [INF] Executed DbCommand (58ms) [Parameters=[@__email_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-08-12 09:38:13.514 +03:00 [INF] Executed DbCommand (30ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (Size = 200), @p3='?' (DbType = DateTime2), @p4='?' (Size = 200), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAtUtc], [ExpiresAtUtc], [ReplacedByToken], [RevokedAtUtc], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-08-12 09:38:13.569 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto'.
+2026-08-12 09:38:13.592 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API) in 1718.1248ms
+2026-08-12 09:38:13.596 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 09:38:13.602 +03:00 [INF] HTTP POST /api/auth/login responded 200 in 1930.9137 ms
+2026-08-12 09:38:13.611 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 1953.5273ms
+2026-08-12 09:38:13.735 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:38:13.741 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:38:13.743 +03:00 [INF] HTTP OPTIONS /api/tickets responded 204 in 2.9403 ms
+2026-08-12 09:38:13.749 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 204 null null 13.2517ms
+2026-08-12 09:38:13.867 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:38:13.889 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:38:14.005 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:38:14.027 +03:00 [INF] Route matched with {action = "Search", controller = "Tickets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.PagedResultDto`1[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto]]] Search(SupportTicketSystem.BL.DTOs.Tickets.TicketQueryDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.TicketsController (SupportTicketSystem.API).
+2026-08-12 09:38:14.365 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+2026-08-12 09:38:14.549 +03:00 [INF] Executed DbCommand (25ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[AssignedAgentId], [t0].[ClosedAtUtc], [t0].[CreatedAtUtc], [t0].[CreatedByUserId], [t0].[Description], [t0].[Priority], [t0].[ResolvedAtUtc], [t0].[RowVersion], [t0].[Status], [t0].[Title], [t0].[UpdatedAtUtc], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role], [u0].[Id], [u0].[CreatedAtUtc], [u0].[Email], [u0].[FirstName], [u0].[IsActive], [u0].[LastName], [u0].[PasswordHash], [u0].[Role]
+FROM (
+    SELECT [t].[Id], [t].[AssignedAgentId], [t].[ClosedAtUtc], [t].[CreatedAtUtc], [t].[CreatedByUserId], [t].[Description], [t].[Priority], [t].[ResolvedAtUtc], [t].[RowVersion], [t].[Status], [t].[Title], [t].[UpdatedAtUtc]
+    FROM [Tickets] AS [t]
+    ORDER BY [t].[CreatedAtUtc] DESC
+    OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+) AS [t0]
+INNER JOIN [Users] AS [u] ON [t0].[CreatedByUserId] = [u].[Id]
+LEFT JOIN [Users] AS [u0] ON [t0].[AssignedAgentId] = [u0].[Id]
+ORDER BY [t0].[CreatedAtUtc] DESC
+2026-08-12 09:38:14.572 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.PagedResultDto`1[[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto, SupportTicketSystem.BL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-12 09:38:14.583 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API) in 543.2841ms
+2026-08-12 09:38:14.585 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:38:14.589 +03:00 [INF] HTTP GET /api/tickets responded 200 in 700.8837 ms
+2026-08-12 09:38:14.594 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 200 null application/json; charset=utf-8 727.4059ms
+2026-08-12 09:38:29.847 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/dashboard/summary - null null
+2026-08-12 09:38:29.850 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:38:29.852 +03:00 [INF] HTTP OPTIONS /api/dashboard/summary responded 204 in 2.3661 ms
+2026-08-12 09:38:29.857 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/dashboard/summary - 204 null null 9.7868ms
+2026-08-12 09:38:29.863 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - null null
+2026-08-12 09:38:29.869 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:38:29.877 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API)'
+2026-08-12 09:38:29.884 +03:00 [INF] Route matched with {action = "GetSummary", controller = "Dashboard"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Dashboard.DashboardSummaryDto]] GetSummary(System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.DashboardController (SupportTicketSystem.API).
+2026-08-12 09:38:29.932 +03:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Status], COUNT(*)
+FROM [Tickets] AS [t]
+GROUP BY [t].[Status]
+2026-08-12 09:38:29.964 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+WHERE [t].[Priority] = N'Critical' AND [t].[Status] IN (N'Open', N'InProgress')
+2026-08-12 09:38:29.985 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[CreatedAtUtc], [t].[ResolvedAtUtc]
+FROM [Tickets] AS [t]
+WHERE [t].[ResolvedAtUtc] IS NOT NULL
+2026-08-12 09:38:30.030 +03:00 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[FirstName] + N' ' + [u].[LastName], (
+    SELECT COUNT(*)
+    FROM [Tickets] AS [t]
+    WHERE [u].[Id] = [t].[AssignedAgentId] AND [t].[Status] = N'Open'), (
+    SELECT COUNT(*)
+    FROM [Tickets] AS [t0]
+    WHERE [u].[Id] = [t0].[AssignedAgentId] AND [t0].[Status] = N'InProgress')
+FROM [Users] AS [u]
+WHERE [u].[Role] = N'SupportAgent' AND [u].[IsActive] = CAST(1 AS bit)
+2026-08-12 09:38:30.045 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@__since_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Key] AS [Date], COUNT(*) AS [Count]
+FROM (
+    SELECT CONVERT(date, [t].[CreatedAtUtc]) AS [Key]
+    FROM [Tickets] AS [t]
+    WHERE [t].[CreatedAtUtc] >= @__since_0
+) AS [t0]
+GROUP BY [t0].[Key]
+2026-08-12 09:38:30.054 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Dashboard.DashboardSummaryDto'.
+2026-08-12 09:38:30.082 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API) in 195.128ms
+2026-08-12 09:38:30.085 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.DashboardController.GetSummary (SupportTicketSystem.API)'
+2026-08-12 09:38:30.086 +03:00 [INF] HTTP GET /api/dashboard/summary responded 200 in 217.4710 ms
+2026-08-12 09:38:30.089 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/dashboard/summary - 200 null application/json; charset=utf-8 225.4881ms
+2026-08-12 09:39:29.674 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/users - null null
+2026-08-12 09:39:29.684 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:39:29.686 +03:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.3400 ms
+2026-08-12 09:39:29.689 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/users - 204 null null 14.3727ms
+2026-08-12 09:39:29.697 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/users - null null
+2026-08-12 09:39:29.701 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:39:29.707 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.UsersController.GetAll (SupportTicketSystem.API)'
+2026-08-12 09:39:29.714 +03:00 [INF] Route matched with {action = "GetAll", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[SupportTicketSystem.BL.DTOs.Users.UserDto]]] GetAll(System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.UsersController (SupportTicketSystem.API).
+2026-08-12 09:39:30.056 +03:00 [INF] Executed DbCommand (327ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+ORDER BY [u].[LastName], [u].[FirstName]
+2026-08-12 09:39:30.063 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SupportTicketSystem.BL.DTOs.Users.UserDto, SupportTicketSystem.BL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-12 09:39:30.069 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.UsersController.GetAll (SupportTicketSystem.API) in 352.7385ms
+2026-08-12 09:39:30.072 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.UsersController.GetAll (SupportTicketSystem.API)'
+2026-08-12 09:39:30.073 +03:00 [INF] HTTP GET /api/users responded 200 in 372.7147 ms
+2026-08-12 09:39:30.076 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/users - 200 null application/json; charset=utf-8 378.8312ms
+2026-08-12 09:39:53.322 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:39:53.326 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:39:53.327 +03:00 [INF] HTTP OPTIONS /api/tickets responded 204 in 1.6564 ms
+2026-08-12 09:39:53.330 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 204 null null 7.2465ms
+2026-08-12 09:39:53.333 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:39:53.336 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:39:53.343 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:39:53.345 +03:00 [INF] Route matched with {action = "Search", controller = "Tickets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.PagedResultDto`1[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto]]] Search(SupportTicketSystem.BL.DTOs.Tickets.TicketQueryDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.TicketsController (SupportTicketSystem.API).
+2026-08-12 09:39:53.365 +03:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+2026-08-12 09:39:53.374 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[AssignedAgentId], [t0].[ClosedAtUtc], [t0].[CreatedAtUtc], [t0].[CreatedByUserId], [t0].[Description], [t0].[Priority], [t0].[ResolvedAtUtc], [t0].[RowVersion], [t0].[Status], [t0].[Title], [t0].[UpdatedAtUtc], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role], [u0].[Id], [u0].[CreatedAtUtc], [u0].[Email], [u0].[FirstName], [u0].[IsActive], [u0].[LastName], [u0].[PasswordHash], [u0].[Role]
+FROM (
+    SELECT [t].[Id], [t].[AssignedAgentId], [t].[ClosedAtUtc], [t].[CreatedAtUtc], [t].[CreatedByUserId], [t].[Description], [t].[Priority], [t].[ResolvedAtUtc], [t].[RowVersion], [t].[Status], [t].[Title], [t].[UpdatedAtUtc]
+    FROM [Tickets] AS [t]
+    ORDER BY [t].[CreatedAtUtc] DESC
+    OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+) AS [t0]
+INNER JOIN [Users] AS [u] ON [t0].[CreatedByUserId] = [u].[Id]
+LEFT JOIN [Users] AS [u0] ON [t0].[AssignedAgentId] = [u0].[Id]
+ORDER BY [t0].[CreatedAtUtc] DESC
+2026-08-12 09:39:53.377 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.PagedResultDto`1[[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto, SupportTicketSystem.BL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-12 09:39:53.378 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API) in 31.1066ms
+2026-08-12 09:39:53.380 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:39:53.381 +03:00 [INF] HTTP GET /api/tickets responded 200 in 45.3110 ms
+2026-08-12 09:39:53.382 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 200 null application/json; charset=utf-8 49.6954ms
+2026-08-12 09:39:57.355 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/logout - null null
+2026-08-12 09:39:57.359 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:39:57.360 +03:00 [INF] HTTP OPTIONS /api/auth/logout responded 204 in 1.6886 ms
+2026-08-12 09:39:57.363 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/logout - 204 null null 8.088ms
+2026-08-12 09:39:57.366 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/logout - application/json 107
+2026-08-12 09:39:57.369 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:39:57.371 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Logout (SupportTicketSystem.API)'
+2026-08-12 09:39:57.378 +03:00 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout(SupportTicketSystem.BL.DTOs.Auth.RefreshRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 09:39:57.422 +03:00 [INF] Executed DbCommand (20ms) [Parameters=[@__token_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[CreatedAtUtc], [r].[ExpiresAtUtc], [r].[ReplacedByToken], [r].[RevokedAtUtc], [r].[Token], [r].[UserId], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [RefreshTokens] AS [r]
+INNER JOIN [Users] AS [u] ON [r].[UserId] = [u].[Id]
+WHERE [r].[Token] = @__token_0
+2026-08-12 09:39:57.444 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [RefreshTokens] SET [RevokedAtUtc] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2026-08-12 09:39:57.454 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-08-12 09:39:57.455 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Logout (SupportTicketSystem.API) in 74.0303ms
+2026-08-12 09:39:57.457 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Logout (SupportTicketSystem.API)'
+2026-08-12 09:39:57.458 +03:00 [INF] HTTP POST /api/auth/logout responded 204 in 88.8297 ms
+2026-08-12 09:39:57.462 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/logout - 204 null null 95.3308ms
+2026-08-12 09:40:00.618 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-08-12 09:40:00.624 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:00.625 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 2.1467 ms
+2026-08-12 09:40:00.628 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 9.6351ms
+2026-08-12 09:40:00.631 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 57
+2026-08-12 09:40:00.638 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:00.638 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 09:40:00.640 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto]] Login(SupportTicketSystem.BL.DTOs.Auth.LoginRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 09:40:00.659 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[@__email_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-08-12 09:40:00.983 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (Size = 200), @p3='?' (DbType = DateTime2), @p4='?' (Size = 200), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAtUtc], [ExpiresAtUtc], [ReplacedByToken], [RevokedAtUtc], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-08-12 09:40:00.987 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto'.
+2026-08-12 09:40:00.989 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API) in 347.3227ms
+2026-08-12 09:40:00.991 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 09:40:00.993 +03:00 [INF] HTTP POST /api/auth/login responded 200 in 355.1991 ms
+2026-08-12 09:40:00.994 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 362.7153ms
+2026-08-12 09:40:01.013 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:40:01.016 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:01.017 +03:00 [INF] HTTP OPTIONS /api/tickets responded 204 in 1.3565 ms
+2026-08-12 09:40:01.019 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 204 null null 6.7026ms
+2026-08-12 09:40:01.026 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:40:01.029 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:01.030 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:40:01.031 +03:00 [INF] Route matched with {action = "Search", controller = "Tickets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.PagedResultDto`1[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto]]] Search(SupportTicketSystem.BL.DTOs.Tickets.TicketQueryDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.TicketsController (SupportTicketSystem.API).
+2026-08-12 09:40:01.050 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_AssignedAgentId_Value_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+WHERE [t].[AssignedAgentId] = @__p_AssignedAgentId_Value_0
+2026-08-12 09:40:01.085 +03:00 [INF] Executed DbCommand (14ms) [Parameters=[@__p_AssignedAgentId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[AssignedAgentId], [t0].[ClosedAtUtc], [t0].[CreatedAtUtc], [t0].[CreatedByUserId], [t0].[Description], [t0].[Priority], [t0].[ResolvedAtUtc], [t0].[RowVersion], [t0].[Status], [t0].[Title], [t0].[UpdatedAtUtc], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role], [u0].[Id], [u0].[CreatedAtUtc], [u0].[Email], [u0].[FirstName], [u0].[IsActive], [u0].[LastName], [u0].[PasswordHash], [u0].[Role]
+FROM (
+    SELECT [t].[Id], [t].[AssignedAgentId], [t].[ClosedAtUtc], [t].[CreatedAtUtc], [t].[CreatedByUserId], [t].[Description], [t].[Priority], [t].[ResolvedAtUtc], [t].[RowVersion], [t].[Status], [t].[Title], [t].[UpdatedAtUtc]
+    FROM [Tickets] AS [t]
+    WHERE [t].[AssignedAgentId] = @__p_AssignedAgentId_Value_0
+    ORDER BY [t].[CreatedAtUtc] DESC
+    OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+) AS [t0]
+INNER JOIN [Users] AS [u] ON [t0].[CreatedByUserId] = [u].[Id]
+LEFT JOIN [Users] AS [u0] ON [t0].[AssignedAgentId] = [u0].[Id]
+ORDER BY [t0].[CreatedAtUtc] DESC
+2026-08-12 09:40:01.089 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.PagedResultDto`1[[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto, SupportTicketSystem.BL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-12 09:40:01.093 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API) in 60.2838ms
+2026-08-12 09:40:01.094 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:40:01.096 +03:00 [INF] HTTP GET /api/tickets responded 200 in 67.6913 ms
+2026-08-12 09:40:01.099 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 200 null application/json; charset=utf-8 73.0312ms
+2026-08-12 09:40:08.281 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tickets/6 - null null
+2026-08-12 09:40:08.283 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:08.285 +03:00 [INF] HTTP OPTIONS /api/tickets/6 responded 204 in 1.6991 ms
+2026-08-12 09:40:08.288 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tickets/6 - 204 null null 7.5079ms
+2026-08-12 09:40:08.292 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tickets/6 - null null
+2026-08-12 09:40:08.295 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:08.297 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.TicketsController.GetById (SupportTicketSystem.API)'
+2026-08-12 09:40:08.302 +03:00 [INF] Route matched with {action = "GetById", controller = "Tickets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Tickets.TicketDetailDto]] GetById(Int32, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.TicketsController (SupportTicketSystem.API).
+2026-08-12 09:40:08.372 +03:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-08-12 09:40:08.419 +03:00 [INF] Executed DbCommand (34ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[AssignedAgentId], [t0].[ClosedAtUtc], [t0].[CreatedAtUtc], [t0].[CreatedByUserId], [t0].[Description], [t0].[Priority], [t0].[ResolvedAtUtc], [t0].[RowVersion], [t0].[Status], [t0].[Title], [t0].[UpdatedAtUtc], [t0].[Id0], [t0].[CreatedAtUtc0], [t0].[Email], [t0].[FirstName], [t0].[IsActive], [t0].[LastName], [t0].[PasswordHash], [t0].[Role], [t0].[Id1], [t0].[CreatedAtUtc1], [t0].[Email0], [t0].[FirstName0], [t0].[IsActive0], [t0].[LastName0], [t0].[PasswordHash0], [t0].[Role0], [t1].[Id], [t1].[AuthorUserId], [t1].[Content], [t1].[CreatedAtUtc], [t1].[TicketId], [t1].[Id0], [t1].[CreatedAtUtc0], [t1].[Email], [t1].[FirstName], [t1].[IsActive], [t1].[LastName], [t1].[PasswordHash], [t1].[Role], [t2].[Id], [t2].[ActivityType], [t2].[ActorUserId], [t2].[CreatedAtUtc], [t2].[NewValue], [t2].[OldValue], [t2].[TicketId], [t2].[Id0], [t2].[CreatedAtUtc0], [t2].[Email], [t2].[FirstName], [t2].[IsActive], [t2].[LastName], [t2].[PasswordHash], [t2].[Role], [t4].[Id], [t4].[AgentUserId], [t4].[CreatedAtUtc], [t4].[Description], [t4].[DurationMinutes], [t4].[TicketId], [t4].[WorkDate], [t4].[Id0], [t4].[CreatedAtUtc0], [t4].[Email], [t4].[FirstName], [t4].[IsActive], [t4].[LastName], [t4].[PasswordHash], [t4].[Role]
+FROM (
+    SELECT TOP(1) [t].[Id], [t].[AssignedAgentId], [t].[ClosedAtUtc], [t].[CreatedAtUtc], [t].[CreatedByUserId], [t].[Description], [t].[Priority], [t].[ResolvedAtUtc], [t].[RowVersion], [t].[Status], [t].[Title], [t].[UpdatedAtUtc], [u].[Id] AS [Id0], [u].[CreatedAtUtc] AS [CreatedAtUtc0], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role], [u0].[Id] AS [Id1], [u0].[CreatedAtUtc] AS [CreatedAtUtc1], [u0].[Email] AS [Email0], [u0].[FirstName] AS [FirstName0], [u0].[IsActive] AS [IsActive0], [u0].[LastName] AS [LastName0], [u0].[PasswordHash] AS [PasswordHash0], [u0].[Role] AS [Role0]
+    FROM [Tickets] AS [t]
+    INNER JOIN [Users] AS [u] ON [t].[CreatedByUserId] = [u].[Id]
+    LEFT JOIN [Users] AS [u0] ON [t].[AssignedAgentId] = [u0].[Id]
+    WHERE [t].[Id] = @__id_0
+) AS [t0]
+LEFT JOIN (
+    SELECT [c].[Id], [c].[AuthorUserId], [c].[Content], [c].[CreatedAtUtc], [c].[TicketId], [u1].[Id] AS [Id0], [u1].[CreatedAtUtc] AS [CreatedAtUtc0], [u1].[Email], [u1].[FirstName], [u1].[IsActive], [u1].[LastName], [u1].[PasswordHash], [u1].[Role]
+    FROM [Comments] AS [c]
+    INNER JOIN [Users] AS [u1] ON [c].[AuthorUserId] = [u1].[Id]
+) AS [t1] ON [t0].[Id] = [t1].[TicketId]
+LEFT JOIN (
+    SELECT [t3].[Id], [t3].[ActivityType], [t3].[ActorUserId], [t3].[CreatedAtUtc], [t3].[NewValue], [t3].[OldValue], [t3].[TicketId], [u2].[Id] AS [Id0], [u2].[CreatedAtUtc] AS [CreatedAtUtc0], [u2].[Email], [u2].[FirstName], [u2].[IsActive], [u2].[LastName], [u2].[PasswordHash], [u2].[Role]
+    FROM [TicketActivities] AS [t3]
+    INNER JOIN [Users] AS [u2] ON [t3].[ActorUserId] = [u2].[Id]
+) AS [t2] ON [t0].[Id] = [t2].[TicketId]
+LEFT JOIN (
+    SELECT [t5].[Id], [t5].[AgentUserId], [t5].[CreatedAtUtc], [t5].[Description], [t5].[DurationMinutes], [t5].[TicketId], [t5].[WorkDate], [u3].[Id] AS [Id0], [u3].[CreatedAtUtc] AS [CreatedAtUtc0], [u3].[Email], [u3].[FirstName], [u3].[IsActive], [u3].[LastName], [u3].[PasswordHash], [u3].[Role]
+    FROM [TimeEntries] AS [t5]
+    INNER JOIN [Users] AS [u3] ON [t5].[AgentUserId] = [u3].[Id]
+) AS [t4] ON [t0].[Id] = [t4].[TicketId]
+ORDER BY [t0].[Id], [t0].[Id0], [t0].[Id1], [t1].[Id], [t1].[Id0], [t2].[Id], [t2].[Id0], [t4].[Id]
+2026-08-12 09:40:08.482 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Tickets.TicketDetailDto'.
+2026-08-12 09:40:08.493 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.TicketsController.GetById (SupportTicketSystem.API) in 189.0152ms
+2026-08-12 09:40:08.495 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.TicketsController.GetById (SupportTicketSystem.API)'
+2026-08-12 09:40:08.496 +03:00 [INF] HTTP GET /api/tickets/6 responded 200 in 201.7544 ms
+2026-08-12 09:40:08.499 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tickets/6 - 200 null application/json; charset=utf-8 207.0242ms
+2026-08-12 09:40:13.643 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/logout - null null
+2026-08-12 09:40:13.648 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:13.649 +03:00 [INF] HTTP OPTIONS /api/auth/logout responded 204 in 1.6015 ms
+2026-08-12 09:40:13.651 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/logout - 204 null null 8.0307ms
+2026-08-12 09:40:13.655 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/logout - application/json 107
+2026-08-12 09:40:13.660 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:13.662 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Logout (SupportTicketSystem.API)'
+2026-08-12 09:40:13.663 +03:00 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout(SupportTicketSystem.BL.DTOs.Auth.RefreshRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 09:40:13.674 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@__token_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[CreatedAtUtc], [r].[ExpiresAtUtc], [r].[ReplacedByToken], [r].[RevokedAtUtc], [r].[Token], [r].[UserId], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [RefreshTokens] AS [r]
+INNER JOIN [Users] AS [u] ON [r].[UserId] = [u].[Id]
+WHERE [r].[Token] = @__token_0
+2026-08-12 09:40:13.682 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [RefreshTokens] SET [RevokedAtUtc] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2026-08-12 09:40:13.685 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-08-12 09:40:13.686 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Logout (SupportTicketSystem.API) in 19.7684ms
+2026-08-12 09:40:13.687 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Logout (SupportTicketSystem.API)'
+2026-08-12 09:40:13.688 +03:00 [INF] HTTP POST /api/auth/logout responded 204 in 28.2494 ms
+2026-08-12 09:40:13.690 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/logout - 204 null null 34.7462ms
+2026-08-12 09:40:16.246 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-08-12 09:40:16.249 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:16.250 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 1.0870 ms
+2026-08-12 09:40:16.253 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 6.7898ms
+2026-08-12 09:40:16.256 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 63
+2026-08-12 09:40:16.259 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:16.260 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 09:40:16.261 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto]] Login(SupportTicketSystem.BL.DTOs.Auth.LoginRequestDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.AuthController (SupportTicketSystem.API).
+2026-08-12 09:40:16.270 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-08-12 09:40:16.463 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (Size = 200), @p3='?' (DbType = DateTime2), @p4='?' (Size = 200), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAtUtc], [ExpiresAtUtc], [ReplacedByToken], [RevokedAtUtc], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-08-12 09:40:16.466 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.Auth.AuthResponseDto'.
+2026-08-12 09:40:16.469 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API) in 203.5903ms
+2026-08-12 09:40:16.471 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.AuthController.Login (SupportTicketSystem.API)'
+2026-08-12 09:40:16.473 +03:00 [INF] HTTP POST /api/auth/login responded 200 in 213.7037 ms
+2026-08-12 09:40:16.475 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 219.4523ms
+2026-08-12 09:40:16.492 +03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:40:16.496 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:16.497 +03:00 [INF] HTTP OPTIONS /api/tickets responded 204 in 1.2840 ms
+2026-08-12 09:40:16.499 +03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 204 null null 6.8088ms
+2026-08-12 09:40:16.505 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - null null
+2026-08-12 09:40:16.510 +03:00 [INF] CORS policy execution successful.
+2026-08-12 09:40:16.511 +03:00 [INF] Executing endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:40:16.513 +03:00 [INF] Route matched with {action = "Search", controller = "Tickets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[SupportTicketSystem.BL.DTOs.PagedResultDto`1[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto]]] Search(SupportTicketSystem.BL.DTOs.Tickets.TicketQueryDto, System.Threading.CancellationToken) on controller SupportTicketSystem.API.Controllers.TicketsController (SupportTicketSystem.API).
+2026-08-12 09:40:16.530 +03:00 [INF] Executed DbCommand (9ms) [Parameters=[@__p_CreatedByUserId_Value_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tickets] AS [t]
+WHERE [t].[CreatedByUserId] = @__p_CreatedByUserId_Value_0
+2026-08-12 09:40:16.556 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@__p_CreatedByUserId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[AssignedAgentId], [t0].[ClosedAtUtc], [t0].[CreatedAtUtc], [t0].[CreatedByUserId], [t0].[Description], [t0].[Priority], [t0].[ResolvedAtUtc], [t0].[RowVersion], [t0].[Status], [t0].[Title], [t0].[UpdatedAtUtc], [u].[Id], [u].[CreatedAtUtc], [u].[Email], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[Role], [u0].[Id], [u0].[CreatedAtUtc], [u0].[Email], [u0].[FirstName], [u0].[IsActive], [u0].[LastName], [u0].[PasswordHash], [u0].[Role]
+FROM (
+    SELECT [t].[Id], [t].[AssignedAgentId], [t].[ClosedAtUtc], [t].[CreatedAtUtc], [t].[CreatedByUserId], [t].[Description], [t].[Priority], [t].[ResolvedAtUtc], [t].[RowVersion], [t].[Status], [t].[Title], [t].[UpdatedAtUtc]
+    FROM [Tickets] AS [t]
+    WHERE [t].[CreatedByUserId] = @__p_CreatedByUserId_Value_0
+    ORDER BY [t].[CreatedAtUtc] DESC
+    OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+) AS [t0]
+INNER JOIN [Users] AS [u] ON [t0].[CreatedByUserId] = [u].[Id]
+LEFT JOIN [Users] AS [u0] ON [t0].[AssignedAgentId] = [u0].[Id]
+ORDER BY [t0].[CreatedAtUtc] DESC
+2026-08-12 09:40:16.560 +03:00 [INF] Executing OkObjectResult, writing value of type 'SupportTicketSystem.BL.DTOs.PagedResultDto`1[[SupportTicketSystem.BL.DTOs.Tickets.TicketListItemDto, SupportTicketSystem.BL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-12 09:40:16.562 +03:00 [INF] Executed action SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API) in 46.8426ms
+2026-08-12 09:40:16.563 +03:00 [INF] Executed endpoint 'SupportTicketSystem.API.Controllers.TicketsController.Search (SupportTicketSystem.API)'
+2026-08-12 09:40:16.565 +03:00 [INF] HTTP GET /api/tickets responded 200 in 55.2693 ms
+2026-08-12 09:40:16.567 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tickets?sortBy=createdAtUtc&sortDescending=true&pageNumber=1&pageSize=10 - 200 null application/json; charset=utf-8 61.965ms

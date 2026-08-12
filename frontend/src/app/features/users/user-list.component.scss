@@ -1,0 +1,23 @@
+.create-card {
+  margin-bottom: 16px;
+}
+
+.create-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.create-form mat-form-field {
+  min-width: 180px;
+  flex: 1 1 180px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.users-table {
+  width: 100%;
+}

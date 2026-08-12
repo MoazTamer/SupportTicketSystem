@@ -1,0 +1,62 @@
+.app-shell {
+  height: 100vh;
+}
+
+.app-sidenav {
+  width: 240px;
+  border-right: 1px solid #e0e0e0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  font-weight: 600;
+  font-size: 18px;
+  color: #3f51b5;
+}
+
+.active-link {
+  background: rgba(63, 81, 181, 0.08);
+  color: #3f51b5;
+}
+
+.app-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.user-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.role-badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  margin-left: 4px;
+}
+
+.app-content {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .app-sidenav {
+    width: 200px;
+  }
+  .app-content {
+    padding: 12px;
+  }
+}

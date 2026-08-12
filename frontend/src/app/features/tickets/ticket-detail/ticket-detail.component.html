@@ -1,0 +1,176 @@
+@if (loading) {
+  <div class="loading-state"><mat-spinner diameter="36"></mat-spinner></div>
+}
+
+@if (!loading && ticket) {
+  <div class="page-header">
+    <div>
+      <a routerLink="/tickets" class="back-link"><mat-icon inline>arrow_back</mat-icon> Back to tickets</a>
+      <h1>#{{ ticket.id }} — {{ ticket.title }}</h1>
+      <div class="chips-row">
+        <app-status-chip [value]="ticket.status" kind="status"></app-status-chip>
+        <app-status-chip [value]="ticket.priority" kind="priority"></app-status-chip>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-grid">
+    <!-- Left: main content -->
+    <div class="main-column">
+      <mat-card>
+        <mat-card-content>
+          <h3>Description</h3>
+          <p class="description">{{ ticket.description }}</p>
+
+          <div class="meta-grid">
+            <div><span class="meta-label">Created by</span><span>{{ ticket.createdByName }}</span></div>
+            <div><span class="meta-label">Assigned agent</span><span>{{ ticket.assignedAgentName || 'Unassigned' }}</span></div>
+            <div><span class="meta-label">Created</span><span>{{ ticket.createdAtUtc | date: 'medium' }}</span></div>
+            <div><span class="meta-label">Last updated</span><span>{{ ticket.updatedAtUtc | date: 'medium' }}</span></div>
+            @if (ticket.resolvedAtUtc) {
+              <div><span class="meta-label">Resolved</span><span>{{ ticket.resolvedAtUtc | date: 'medium' }}</span></div>
+            }
+            @if (ticket.closedAtUtc) {
+              <div><span class="meta-label">Closed</span><span>{{ ticket.closedAtUtc | date: 'medium' }}</span></div>
+            }
+            <div><span class="meta-label">Total time logged</span><span>{{ formatMinutes(ticket.totalTimeSpentMinutes) }}</span></div>
+          </div>
+        </mat-card-content>
+      </mat-card>
+
+      <mat-tab-group class="content-tabs">
+        <mat-tab label="Activity Timeline">
+          <div class="tab-panel">
+            @for (entry of ticket.timeline; track entry.createdAtUtc + entry.type) {
+              <div class="timeline-entry">
+                <mat-icon class="timeline-icon">
+                  @switch (entry.type) {
+                    @case ('Created') { flag }
+                    @case ('StatusChanged') { sync_alt }
+                    @case ('PriorityChanged') { priority_high }
+                    @case ('AssigneeChanged') { person_add }
+                    @case ('CommentAdded') { chat_bubble_outline }
+                    @case ('TimeLogged') { schedule }
+                  }
+                </mat-icon>
+                <div class="timeline-body">
+                  <p class="timeline-text">
+                    <strong>{{ entry.actorName }}</strong>
+                    @if (entry.type === 'CommentAdded') {
+                      commented: "{{ entry.text }}"
+                    } @else if (entry.oldValue) {
+                      changed {{ entry.type | readableEnum }} from <em>{{ entry.oldValue }}</em> to <em>{{ entry.newValue }}</em>
+                    } @else {
+                      {{ entry.newValue }}
+                    }
+                  </p>
+                  <span class="timeline-date">{{ entry.createdAtUtc | date: 'medium' }}</span>
+                </div>
+              </div>
+            }
+
+            <mat-divider style="margin: 16px 0;"></mat-divider>
+
+            <form [formGroup]="commentForm" (ngSubmit)="submitComment()" class="comment-form">
+              <mat-form-field appearance="outline" class="full-width">
+                <mat-label>Add a comment</mat-label>
+                <textarea matInput formControlName="content" rows="3"></textarea>
+              </mat-form-field>
+              <button mat-flat-button color="primary" type="submit" [disabled]="commentSaving">Post Comment</button>
+            </form>
+          </div>
+        </mat-tab>
+
+        <mat-tab label="Time Tracking ({{ formatMinutes(ticket.totalTimeSpentMinutes) }})">
+          <div class="tab-panel">
+            @for (entry of ticket.timeEntries; track entry.id) {
+              <div class="time-entry-row">
+                <div>
+                  <strong>{{ entry.agentName }}</strong> — {{ entry.workDate | date: 'mediumDate' }}
+                  <div class="time-entry-desc">{{ entry.description }}</div>
+                </div>
+                <span class="time-entry-duration">{{ formatMinutes(entry.durationMinutes) }}</span>
+              </div>
+            }
+            @if (ticket.timeEntries.length === 0) {
+              <p class="empty-hint">No time logged yet.</p>
+            }
+
+            @if (canLogTime) {
+              <mat-divider style="margin: 16px 0;"></mat-divider>
+              <form [formGroup]="timeEntryForm" (ngSubmit)="submitTimeEntry()" class="time-entry-form">
+                <mat-form-field appearance="outline">
+                  <mat-label>Work date</mat-label>
+                  <input matInput [matDatepicker]="picker" formControlName="workDate" [max]="today" />
+                  <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+                  <mat-datepicker #picker></mat-datepicker>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                  <mat-label>Duration (minutes)</mat-label>
+                  <input matInput type="number" formControlName="durationMinutes" min="1" max="1440" />
+                </mat-form-field>
+
+                <mat-form-field appearance="outline" class="full-width">
+                  <mat-label>Description (optional)</mat-label>
+                  <input matInput formControlName="description" />
+                </mat-form-field>
+
+                <button mat-flat-button color="primary" type="submit" [disabled]="timeEntrySaving">Log Time</button>
+              </form>
+            }
+          </div>
+        </mat-tab>
+      </mat-tab-group>
+    </div>
+
+    <!-- Right: action panel -->
+    <div class="side-column">
+      <mat-card>
+        <mat-card-header><mat-card-title>Actions</mat-card-title></mat-card-header>
+        <mat-card-content>
+          @if (availableStatusTransitions.length > 0) {
+            <p class="action-label">Change status</p>
+            <div class="status-buttons">
+              @for (s of availableStatusTransitions; track s) {
+                <button mat-stroked-button (click)="changeStatus(s)" [disabled]="statusSaving">
+                  Move to {{ s | readableEnum }}
+                </button>
+              }
+            </div>
+          } @else {
+            <p class="empty-hint">No status changes available to you right now.</p>
+          }
+
+          @if (canChangePriority) {
+            <mat-divider style="margin: 16px 0;"></mat-divider>
+            <p class="action-label">Priority</p>
+            <mat-form-field appearance="outline" class="full-width">
+              <mat-select [formControl]="priorityControl">
+                @for (p of priorities; track p) {
+                  <mat-option [value]="p">{{ p }}</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+            <button mat-flat-button (click)="savePriority()" [disabled]="prioritySaving">Update Priority</button>
+          }
+
+          @if (canAssign) {
+            <mat-divider style="margin: 16px 0;"></mat-divider>
+            <p class="action-label">Assign to agent</p>
+            <mat-form-field appearance="outline" class="full-width">
+              <mat-select [formControl]="assignControl">
+                @for (agent of agents; track agent.id) {
+                  <mat-option [value]="agent.id">{{ agent.firstName }} {{ agent.lastName }}</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+            <button mat-flat-button (click)="saveAssignment()" [disabled]="assignSaving || assignControl.value === null">
+              Assign
+            </button>
+          }
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </div>
+}

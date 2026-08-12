@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+appsettings.Production.json
+*.db
+*.log
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.swp
+
+# Secrets
+**/secrets.json

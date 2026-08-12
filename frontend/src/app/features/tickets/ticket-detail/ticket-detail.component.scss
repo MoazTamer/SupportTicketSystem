@@ -1,0 +1,144 @@
+.loading-state {
+  display: flex;
+  justify-content: center;
+  padding: 64px 0;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: #616161;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.chips-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+@media (max-width: 900px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.main-column, .side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.description {
+  white-space: pre-wrap;
+  color: #424242;
+  margin-bottom: 16px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.meta-label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #9e9e9e;
+}
+
+.content-tabs {
+  background: white;
+  border-radius: 4px;
+}
+
+.tab-panel {
+  padding: 16px 4px;
+}
+
+.timeline-entry {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.timeline-icon {
+  color: #9e9e9e;
+  margin-top: 2px;
+}
+
+.timeline-text {
+  margin: 0 0 2px;
+  font-size: 14px;
+}
+
+.timeline-date {
+  font-size: 12px;
+  color: #9e9e9e;
+}
+
+.full-width { width: 100%; }
+
+.comment-form, .time-entry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.time-entry-form {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.time-entry-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.time-entry-desc {
+  font-size: 12px;
+  color: #757575;
+}
+
+.time-entry-duration {
+  font-weight: 600;
+  color: #3f51b5;
+}
+
+.empty-hint {
+  color: #9e9e9e;
+  font-size: 13px;
+}
+
+.action-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #757575;
+  margin-bottom: 8px;
+}
+
+.status-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
